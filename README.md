@@ -44,4 +44,4 @@ To build a data-driven system that demonstrates how sentiment analysis can suppo
 
 ## 👨‍💻 Author
 **Gurumurthy V**  
-Aspiring Data Analyst | Python • SQL • Power BI | MCA 2026
+Aspiring Data Analyst
